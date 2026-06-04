@@ -3,6 +3,7 @@
   "short_name": "我的日记",
   "description": "一款简洁的每日日记应用，记录生活点滴",
   "start_url": "./daily-journal.html",
+  "scope": ".",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#f8fafc",
