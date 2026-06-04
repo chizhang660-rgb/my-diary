@@ -1,0 +1,15 @@
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 不需要上传的文件
+第二类曲线积分_笔记.docx
+example.html
+skills-lock.json
+
+# Claude 配置（可选保留）
+# .claude/
+
+# Node
+node_modules/

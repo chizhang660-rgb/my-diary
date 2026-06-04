@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <!-- 背景 -->
+  <rect width="192" height="192" rx="32" fill="url(#bg)"/>
+  <!-- 书页 -->
+  <rect x="48" y="32" width="96" height="128" rx="8" fill="white" opacity="0.95"/>
+  <!-- 横线 -->
+  <line x1="60" y1="70" x2="132" y2="70" stroke="#e2e8f0" stroke-width="3" stroke-linecap="round"/>
+  <line x1="60" y1="90" x2="132" y2="90" stroke="#e2e8f0" stroke-width="3" stroke-linecap="round"/>
+  <line x1="60" y1="110" x2="110" y2="110" stroke="#e2e8f0" stroke-width="3" stroke-linecap="round"/>
+  <!-- 笔 -->
+  <g transform="translate(120, 48) rotate(30)">
+    <rect x="0" y="0" width="8" height="40" rx="4" fill="#f59e0b"/>
+    <polygon points="2,40 6,40 4,55" fill="#1e293b"/>
+  </g>
+</svg>
